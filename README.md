@@ -19,6 +19,10 @@
   <img src="screenshots/screenshot-faded.png" alt="Screenshot">
 </div>
 
+For Amd or Nvidia check the scripts folder or here : 
+
+https://github.com/KittyBua/Luminance/releases
+
 ## Install from Flathub
 <a href='https://flathub.org/apps/com.sidevesh.Luminance'>
 <img width='200' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
