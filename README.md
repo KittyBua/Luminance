@@ -25,7 +25,7 @@ https://github.com/KittyBua/Luminance/releases
 
 and install : sudo pacman -S i2c-tools
 
-sudo pacman -S 
+sudo pacman -S ddcutil
 
 ## Install from Flathub
 <a href='https://flathub.org/apps/com.sidevesh.Luminance'>
