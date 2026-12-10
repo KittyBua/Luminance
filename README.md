@@ -19,9 +19,13 @@
   <img src="screenshots/screenshot-faded.png" alt="Screenshot">
 </div>
 
-For Amd or Nvidia check the scripts folder or here : 
+For Amd or Nvidia (Arch) check the scripts folder or here : 
 
 https://github.com/KittyBua/Luminance/releases
+
+and install : sudo pacman -S i2c-tools
+
+sudo pacman -S 
 
 ## Install from Flathub
 <a href='https://flathub.org/apps/com.sidevesh.Luminance'>
